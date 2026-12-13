@@ -1,2 +1,2 @@
-# SP-SRC
-An analytical program designed to create graphs and charts for a minecraft spark profiler result. 
+# Siddy's Plugin : Spark Result Calculator
+SparkResultCaluculator is an analytical program designed to create graphs and charts for a minecraft spark profiler result. This program was used to create useful graphs and information for various plugins that Siddy makes. Whilst being completely free to use, this comes with many features, like .sparkprofile to json, and then json to graphs, charts, xml, yml, markdown and spreadsheets. Feel free to fork it and report any issues
