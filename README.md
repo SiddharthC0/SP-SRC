@@ -3,6 +3,8 @@
 
 Built completely in python, it ships with a elegant and good looking GUI. Its a utility, and not a game related thing, and isn't meant for gamers, but server owners that want to measure performance of their server and all.
 
+**NOTE**: It comes with a default analysis for example purposes, basically an advertisement but hidden!
+
 ## Running Requirements
 - Python 3.10+
 - Matplotlib and NumPy
